@@ -1,0 +1,20 @@
+
+[core]
+  client-version = "none"
+
+[ledger]
+
+  [ledger."origin/358380861629/magicfarmacia"]
+    head = true
+    ledgerid = "76be4163e9ff4775b014a7a088633810"
+    ledgername = "magicfarmacia"
+    ref = "refs/remotes/origin/358380861629/76be4163e9ff4775b014a7a088633810"
+    remote = "origin"
+    zoneid = 358380861629
+
+[remote]
+
+  [remote.origin]
+    papport = 9092
+    server = "localhost"
+    zapport = 9091
